@@ -28,6 +28,7 @@
       "minecraft:snowy_plains": "2026-12-15 17:06:07 +0700",
       "minecraft:snowy_taiga": "2026-12-15 17:07:14 +0700",
       "minecraft:old_growth_birch_forest": "2026-12-13 19:31:42 +0700",
+      "minecraft:deep_dark": "2026-12-19 13:43:56 +0700",
       "minecraft:grove": "2026-12-13 15:53:49 +0700",
       "minecraft:meadow": "2026-12-14 00:38:16 +0700",
       "minecraft:savanna": "2026-12-13 19:38:57 +0700",
@@ -3460,6 +3461,36 @@
   "minecraft:recipes/building_blocks/red_nether_bricks": {
     "criteria": {
       "has_nether_wart": "2026-12-18 23:48:48 +0700"
+    },
+    "done": true
+  },
+  "minecraft:adventure/avoid_vibration": {
+    "criteria": {
+      "avoid_vibration": "2026-12-19 13:48:30 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_slab": {
+    "criteria": {
+      "has_polished_andesite": "2026-12-19 11:51:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_slab_from_polished_andesite_stonecutting": {
+    "criteria": {
+      "has_polished_andesite": "2026-12-19 11:51:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_stairs": {
+    "criteria": {
+      "has_polished_andesite": "2026-12-19 11:51:37 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_andesite_stairs_from_polished_andesite_stonecutting": {
+    "criteria": {
+      "has_polished_andesite": "2026-12-19 11:51:37 +0700"
     },
     "done": true
   },
