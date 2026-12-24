@@ -9,6 +9,7 @@
       "minecraft:river": "2026-12-13 21:26:18 +0700",
       "minecraft:lukewarm_ocean": "2026-12-13 21:48:12 +0700",
       "minecraft:stony_shore": "2026-12-13 16:53:03 +0700",
+      "minecraft:dripstone_caves": "2026-12-24 02:05:06 +0700",
       "minecraft:old_growth_birch_forest": "2026-12-14 04:44:27 +0700",
       "minecraft:ocean": "2026-12-13 05:13:24 +0700",
       "minecraft:cherry_grove": "2026-12-21 07:10:32 +0700",
@@ -440,6 +441,7 @@
       "minecraft:pillager": "2026-12-21 07:11:18 +0700",
       "minecraft:cave_spider": "2026-12-13 18:16:40 +0700",
       "minecraft:skeleton": "2026-12-13 02:26:19 +0700",
+      "minecraft:enderman": "2026-12-24 02:07:00 +0700",
       "minecraft:witch": "2026-12-18 01:06:53 +0700",
       "minecraft:spider": "2026-12-15 01:54:32 +0700",
       "minecraft:zombie": "2026-12-13 02:08:22 +0700",
@@ -3879,6 +3881,48 @@
   "minecraft:recipes/decorations/bamboo_mosaic": {
     "criteria": {
       "has_bamboo_slab": "2026-12-23 07:20:56 +0700"
+    },
+    "done": true
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-23 21:37:53 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bricks": {
+    "criteria": {
+      "has_brick": "2026-12-23 21:42:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/decorated_pot_simple": {
+    "criteria": {
+      "has_brick": "2026-12-23 21:42:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-12-23 21:42:45 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-12-24 02:04:55 +0700"
+    },
+    "done": true
+  },
+  "minecraft:end/root": {
+    "criteria": {
+      "entered_end": "2026-12-24 02:05:29 +0700"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_end": {
+    "criteria": {
+      "entered_end": "2026-12-24 02:05:29 +0700"
     },
     "done": true
   },
