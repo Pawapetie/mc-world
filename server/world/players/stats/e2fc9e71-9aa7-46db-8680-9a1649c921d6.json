@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 156282,
+      "minecraft:total_world_time": 156282,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 10,
+      "minecraft:play_time": 156282,
+      "minecraft:time_since_death": 156282
+    },
+    "minecraft:picked_up": {
+      "minecraft:bamboo": 2
+    }
+  },
+  "DataVersion": 5023
+}

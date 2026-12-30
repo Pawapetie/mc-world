@@ -1,0 +1,12 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 3431237,
+      "minecraft:total_world_time": 3431237,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 3431237,
+      "minecraft:time_since_death": 3431237
+    }
+  },
+  "DataVersion": 5023
+}
